@@ -1,0 +1,151 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: lightyellow;
+}
+
+nav {
+    background-color: darkblue;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+.hero {
+    background-color: teal;
+    color: white;
+    text-align: center;
+    padding: 80px 15px;
+}
+
+.hero h1 {
+    font-size: 40px;
+}
+
+.btn, button {
+    background-color: orange;
+    color: darkblue;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 20px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn:hover, button:hover {
+    background-color: yellow;
+}
+
+.content {
+    text-align: center;
+    padding: 40px 15px;
+}
+
+.content h1 {
+    color: teal;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.card {
+    background-color: white;
+    width: 260px;
+    padding: 18px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px gray;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card h2 {
+    color: crimson;
+}
+
+.about-hero, .contact-hero {
+    background-color: mediumseagreen;
+    color: white;
+    text-align: center;
+    padding: 55px 15px;
+}
+
+.form {
+    background-color: white;
+    max-width: 450px;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px gray;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid gray;
+    border-radius: 8px;
+}
+
+textarea {
+    height: 110px;
+}
+
+footer {
+    background-color: darkblue;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .card {
+        width: 90%;
+    }
+}
